@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #b29b9b;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .container {
+            background: white;
+            width: 700px;
+			height:500px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        a {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 15px;
+            background: #1976d2;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        a:hover {
+            background: #125da1;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+    <h1>Welcome to User Home Page</h1>
+    <p>Use the button below to view the list of user.</p>
+
+    <a href="/" th:href="@{/showUserPage}">View User</a>
+	<a href="/" th:href="@{/registerPage}">Register User</a>
+	<a href="/" th:href="@{/updatePage}">Update User</a>
+	<a href="/" th:href="@{/deletePage}">Delete User</a>
+</div>
+</body>
+</html>
